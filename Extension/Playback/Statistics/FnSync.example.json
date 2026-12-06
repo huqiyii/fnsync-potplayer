@@ -1,0 +1,11 @@
+{
+  "server_url": "https://nas.example.invalid:5667",
+  "username": "",
+  "password": "",
+  "source_prefix": "Z:\\",
+  "nas_root": "",
+  "dry_run": true,
+  "debug": false,
+  "restore_remote": true,
+  "sync_on_seek": true
+}
